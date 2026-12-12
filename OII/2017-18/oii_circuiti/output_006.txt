@@ -1,0 +1,7 @@
+temp[0] = in[0] + in[1]
+temp[1] = in[2] + in[3]
+temp[2] = in[4] + in[5]
+temp[3] = in[6] + in[7]
+temp[4] = temp[0] + temp[1]
+temp[5] = temp[2] + temp[3]
+out[0] = temp[4] + temp[5]
