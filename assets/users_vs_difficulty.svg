@@ -1,0 +1,284 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 420" width="840" height="420">
+<rect x="0.5" y="0.5" width="839" height="419" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="24" y="32" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600">Punti difficoltà vs Utenti che hanno risolto il problema</text>
+<text x="24" y="52" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Asse X logaritmico (utenti risolti) · Dimensione cerchio = soluzioni inviate totali su OliTraining</text>
+<circle cx="625" cy="26" r="5" fill="#3fb950"/>
+<text x="636" y="30" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">100%</text>
+<circle cx="695" cy="26" r="5" fill="#f0883e"/>
+<text x="706" y="30" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Parziale</text>
+<line x1="64" y1="362.0" x2="810" y2="362.0" stroke="#21262d" stroke-width="1"/>
+<text x="54" y="366.0" text-anchor="end" fill="#8b949e" font-family="monospace" font-size="11">0</text>
+<line x1="64" y1="307.1" x2="810" y2="307.1" stroke="#21262d" stroke-width="1"/>
+<text x="54" y="311.1" text-anchor="end" fill="#8b949e" font-family="monospace" font-size="11">200</text>
+<line x1="64" y1="252.3" x2="810" y2="252.3" stroke="#21262d" stroke-width="1"/>
+<text x="54" y="256.3" text-anchor="end" fill="#8b949e" font-family="monospace" font-size="11">400</text>
+<line x1="64" y1="197.4" x2="810" y2="197.4" stroke="#21262d" stroke-width="1"/>
+<text x="54" y="201.4" text-anchor="end" fill="#8b949e" font-family="monospace" font-size="11">600</text>
+<line x1="64" y1="142.6" x2="810" y2="142.6" stroke="#21262d" stroke-width="1"/>
+<text x="54" y="146.6" text-anchor="end" fill="#8b949e" font-family="monospace" font-size="11">800</text>
+<line x1="64" y1="87.7" x2="810" y2="87.7" stroke="#21262d" stroke-width="1"/>
+<text x="54" y="91.7" text-anchor="end" fill="#8b949e" font-family="monospace" font-size="11">1000</text>
+<line x1="128.8" y1="74" x2="128.8" y2="362" stroke="#21262d" stroke-width="1"/>
+<text x="128.8" y="380" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="11">10</text>
+<line x1="231.1" y1="74" x2="231.1" y2="362" stroke="#21262d" stroke-width="1"/>
+<text x="231.1" y="380" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="11">25</text>
+<line x1="308.5" y1="74" x2="308.5" y2="362" stroke="#21262d" stroke-width="1"/>
+<text x="308.5" y="380" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="11">50</text>
+<line x1="385.9" y1="74" x2="385.9" y2="362" stroke="#21262d" stroke-width="1"/>
+<text x="385.9" y="380" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="11">100</text>
+<line x1="488.2" y1="74" x2="488.2" y2="362" stroke="#21262d" stroke-width="1"/>
+<text x="488.2" y="380" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="11">250</text>
+<line x1="565.6" y1="74" x2="565.6" y2="362" stroke="#21262d" stroke-width="1"/>
+<text x="565.6" y="380" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="11">500</text>
+<line x1="643.0" y1="74" x2="643.0" y2="362" stroke="#21262d" stroke-width="1"/>
+<text x="643.0" y="380" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="11">1000</text>
+<line x1="745.4" y1="74" x2="745.4" y2="362" stroke="#21262d" stroke-width="1"/>
+<text x="745.4" y="380" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="11">2500</text>
+<circle cx="428.2" cy="357.3" r="6.5" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_risk: 17 pt, 146 utenti, 633 invii</title></circle>
+<circle cx="480.4" cy="355.1" r="7.6" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>oii_accensione: 25 pt, 233 utenti, 3000 invii</title></circle>
+<circle cx="496.4" cy="359.3" r="7.3" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>preoii_vm: 10 pt, 269 utenti, 2089 invii</title></circle>
+<circle cx="409.9" cy="342.5" r="7.1" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_atc: 71 pt, 124 utenti, 1463 invii</title></circle>
+<circle cx="430.4" cy="357.9" r="6.5" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_alienabc: 15 pt, 149 utenti, 680 invii</title></circle>
+<circle cx="296.7" cy="327.2" r="6.6" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_grid: 127 pt, 45 utenti, 701 invii</title></circle>
+<circle cx="508.2" cy="359.3" r="7.4" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>tecla: 10 pt, 299 utenti, 2480 invii</title></circle>
+<circle cx="139.4" cy="87.7" r="5.6" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_areaunderpath: 1000 pt, 11 utenti, 184 invii</title></circle>
+<circle cx="303.9" cy="296.2" r="5.9" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>sortilegio_tempesta: 240 pt, 48 utenti, 293 invii</title></circle>
+<circle cx="395.5" cy="345.3" r="7.0" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_brackets2: 61 pt, 109 utenti, 1285 invii</title></circle>
+<circle cx="498.9" cy="357.9" r="7.4" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>barbablu: 15 pt, 275 utenti, 2270 invii</title></circle>
+<circle cx="319.1" cy="324.4" r="5.4" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>preoii_cappelli: 137 pt, 55 utenti, 137 invii</title></circle>
+<circle cx="780.1" cy="359.3" r="9.0" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_biglietti: 10 pt, 3411 utenti, 32392 invii</title></circle>
+<circle cx="349.2" cy="231.4" r="6.9" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>preoii_biliardino: 476 pt, 72 utenti, 1211 invii</title></circle>
+<circle cx="353.8" cy="326.3" r="6.5" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_binarychess: 130 pt, 75 utenti, 683 invii</title></circle>
+<circle cx="363.7" cy="334.3" r="6.5" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_andxor: 101 pt, 82 utenti, 615 invii</title></circle>
+<circle cx="341.2" cy="323.1" r="6.4" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_divisor: 142 pt, 67 utenti, 547 invii</title></circle>
+<circle cx="430.4" cy="358.2" r="6.7" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>itday_semafori: 14 pt, 149 utenti, 859 invii</title></circle>
+<circle cx="543.5" cy="359.3" r="7.6" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>mincammino2: 10 pt, 410 utenti, 3307 invii</title></circle>
+<circle cx="493.0" cy="358.7" r="6.9" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>minato: 12 pt, 261 utenti, 1170 invii</title></circle>
+<circle cx="444.5" cy="334.8" r="7.0" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>rangetree3: 99 pt, 169 utenti, 1279 invii</title></circle>
+<circle cx="336.1" cy="302.8" r="7.1" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>oii_orticoltura: 216 pt, 64 utenti, 1634 invii</title></circle>
+<circle cx="528.0" cy="359.3" r="7.4" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_lights: 10 pt, 357 utenti, 2486 invii</title></circle>
+<circle cx="413.5" cy="344.4" r="6.4" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>oii_botanicus: 64 pt, 128 utenti, 553 invii</title></circle>
+<circle cx="477.9" cy="359.3" r="6.6" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>pizzini: 10 pt, 228 utenti, 709 invii</title></circle>
+<circle cx="608.6" cy="359.3" r="8.0" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_coinchange: 10 pt, 735 utenti, 5273 invii</title></circle>
+<circle cx="289.0" cy="193.3" r="6.9" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>po_pietre: 615 pt, 42 utenti, 1183 invii</title></circle>
+<circle cx="469.3" cy="353.2" r="7.4" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>oii_bottleneck: 32 pt, 211 utenti, 2352 invii</title></circle>
+<circle cx="495.6" cy="359.3" r="6.8" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>itday_typst: 10 pt, 267 utenti, 1042 invii</title></circle>
+<circle cx="401.5" cy="340.1" r="6.4" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>preoii_triplets: 80 pt, 115 utenti, 562 invii</title></circle>
+<circle cx="535.3" cy="359.3" r="7.7" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>connessioni: 10 pt, 381 utenti, 3647 invii</title></circle>
+<circle cx="301.6" cy="340.6" r="5.4" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>sortilegio_cms: 78 pt, 47 utenti, 132 invii</title></circle>
+<circle cx="509.3" cy="359.3" r="6.9" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_estintori: 10 pt, 302 utenti, 1206 invii</title></circle>
+<circle cx="621.3" cy="359.3" r="7.9" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>sommelier: 10 pt, 823 utenti, 4952 invii</title></circle>
+<circle cx="255.1" cy="187.0" r="5.6" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_countturns: 638 pt, 31 utenti, 172 invii</title></circle>
+<circle cx="578.9" cy="359.3" r="7.6" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>lwf: 10 pt, 563 utenti, 3282 invii</title></circle>
+<circle cx="648.4" cy="359.3" r="8.9" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>abc_rsa: 10 pt, 1049 utenti, 20115 invii</title></circle>
+<circle cx="349.2" cy="213.3" r="6.6" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>crocodile: 542 pt, 72 utenti, 698 invii</title></circle>
+<circle cx="372.9" cy="341.7" r="6.2" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>preoii_fotosintesi: 74 pt, 89 utenti, 427 invii</title></circle>
+<circle cx="511.9" cy="359.3" r="6.9" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_parkour: 10 pt, 309 utenti, 1156 invii</title></circle>
+<circle cx="317.1" cy="288.2" r="5.6" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>preoii_crew: 269 pt, 54 utenti, 173 invii</title></circle>
+<circle cx="505.2" cy="359.3" r="6.8" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>itday_decathlon: 10 pt, 291 utenti, 1057 invii</title></circle>
+<circle cx="462.7" cy="356.8" r="6.9" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>depura: 19 pt, 199 utenti, 1210 invii</title></circle>
+<circle cx="594.9" cy="359.3" r="8.4" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>dijkstra: 10 pt, 650 utenti, 10399 invii</title></circle>
+<circle cx="268.7" cy="279.2" r="5.3" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>sortilegio_disastro: 302 pt, 35 utenti, 122 invii</title></circle>
+<circle cx="638.1" cy="359.3" r="7.7" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>discesa: 10 pt, 957 utenti, 3669 invii</title></circle>
+<circle cx="356.7" cy="343.1" r="6.1" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>sortilegio_pasti: 69 pt, 77 utenti, 379 invii</title></circle>
+<circle cx="349.2" cy="303.6" r="6.6" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_dogtrick: 213 pt, 72 utenti, 758 invii</title></circle>
+<circle cx="546.2" cy="359.3" r="7.5" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>domino: 10 pt, 420 utenti, 2844 invii</title></circle>
+<circle cx="504.0" cy="357.3" r="7.5" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>oii_acquisti: 17 pt, 288 utenti, 2581 invii</title></circle>
+<circle cx="517.2" cy="359.3" r="7.1" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>essenza: 10 pt, 324 utenti, 1467 invii</title></circle>
+<circle cx="334.3" cy="276.4" r="6.8" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>preoii_armadio: 312 pt, 63 utenti, 1039 invii</title></circle>
+<circle cx="251.4" cy="302.8" r="5.4" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>egoi_ferriswheel: 216 pt, 30 utenti, 128 invii</title></circle>
+<circle cx="417.7" cy="351.0" r="7.5" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_fibonaccibug: 40 pt, 133 utenti, 2565 invii</title></circle>
+<circle cx="616.6" cy="359.3" r="8.1" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_islands: 10 pt, 789 utenti, 6464 invii</title></circle>
+<circle cx="356.7" cy="318.4" r="6.9" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_fire: 159 pt, 77 utenti, 1094 invii</title></circle>
+<circle cx="549.3" cy="359.3" r="7.6" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_flappybird: 10 pt, 432 utenti, 2987 invii</title></circle>
+<circle cx="603.5" cy="359.3" r="7.3" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_flea: 10 pt, 702 utenti, 2100 invii</title></circle>
+<circle cx="497.6" cy="350.8" r="7.5" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>rangetree1: 41 pt, 272 utenti, 2939 invii</title></circle>
+<circle cx="536.1" cy="359.3" r="7.6" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_rainstorm: 10 pt, 384 utenti, 2952 invii</title></circle>
+<circle cx="401.5" cy="332.7" r="6.3" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>preoii_porcellino: 107 pt, 115 utenti, 464 invii</title></circle>
+<circle cx="303.9" cy="170.8" r="6.4" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>pre_boi_sbarramento: 697 pt, 48 utenti, 567 invii</title></circle>
+<circle cx="479.4" cy="359.3" r="7.3" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>itday_piante: 10 pt, 231 utenti, 2044 invii</title></circle>
+<circle cx="398.5" cy="357.3" r="6.7" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>itday_bouquet: 17 pt, 112 utenti, 825 invii</title></circle>
+<circle cx="526.7" cy="359.3" r="7.3" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>mojito: 10 pt, 353 utenti, 1928 invii</title></circle>
+<circle cx="455.8" cy="356.5" r="7.0" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>giostre: 20 pt, 187 utenti, 1287 invii</title></circle>
+<circle cx="332.5" cy="308.8" r="6.1" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_gossip: 194 pt, 62 utenti, 379 invii</title></circle>
+<circle cx="358.1" cy="270.4" r="6.7" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>preoii_catene: 334 pt, 78 utenti, 875 invii</title></circle>
+<circle cx="642.7" cy="359.3" r="7.7" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>grandprix: 10 pt, 997 utenti, 3482 invii</title></circle>
+<circle cx="455.8" cy="346.6" r="7.5" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>oii_grattacieli: 56 pt, 187 utenti, 2595 invii</title></circle>
+<circle cx="482.7" cy="356.8" r="7.5" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_christmas: 19 pt, 238 utenti, 2787 invii</title></circle>
+<circle cx="405.3" cy="359.0" r="5.9" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_gridtoll: 11 pt, 119 utenti, 257 invii</title></circle>
+<circle cx="595.3" cy="359.3" r="7.7" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_candies: 10 pt, 652 utenti, 3750 invii</title></circle>
+<circle cx="514.0" cy="359.0" r="7.6" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>helloworld: 11 pt, 315 utenti, 3338 invii</title></circle>
+<circle cx="367.7" cy="304.9" r="7.0" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_railroad: 208 pt, 85 utenti, 1251 invii</title></circle>
+<circle cx="539.3" cy="359.3" r="7.0" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>triangolo: 10 pt, 395 utenti, 1291 invii</title></circle>
+<circle cx="461.6" cy="357.1" r="7.3" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_lootboxes: 18 pt, 197 utenti, 1986 invii</title></circle>
+<circle cx="486.9" cy="359.3" r="7.4" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>preoii_incontri2: 10 pt, 247 utenti, 2235 invii</title></circle>
+<circle cx="239.7" cy="291.2" r="5.5" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_increasingxor: 258 pt, 27 utenti, 152 invii</title></circle>
+<circle cx="347.6" cy="299.2" r="7.4" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_walker: 229 pt, 71 utenti, 2284 invii</title></circle>
+<circle cx="375.4" cy="325.2" r="6.9" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_treeancestor: 134 pt, 91 utenti, 1210 invii</title></circle>
+<circle cx="565.6" cy="359.3" r="7.2" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_keyboardshift: 10 pt, 500 utenti, 1729 invii</title></circle>
+<circle cx="748.8" cy="359.3" r="8.4" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>collatz: 10 pt, 2578 utenti, 9569 invii</title></circle>
+<circle cx="679.3" cy="359.3" r="8.5" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>poldo: 10 pt, 1384 utenti, 11800 invii</title></circle>
+<circle cx="673.4" cy="359.3" r="8.1" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>spartizione: 10 pt, 1312 utenti, 6156 invii</title></circle>
+<circle cx="545.9" cy="359.3" r="7.5" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_rectangle: 10 pt, 419 utenti, 2838 invii</title></circle>
+<circle cx="496.4" cy="359.3" r="6.7" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_binaria: 10 pt, 269 utenti, 844 invii</title></circle>
+<circle cx="633.2" cy="359.3" r="8.9" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>abc_quadri: 10 pt, 916 utenti, 20201 invii</title></circle>
+<circle cx="432.6" cy="359.3" r="6.0" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_luckydice: 10 pt, 152 utenti, 299 invii</title></circle>
+<circle cx="381.3" cy="304.9" r="7.0" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>tai_lunapark: 208 pt, 96 utenti, 1329 invii</title></circle>
+<circle cx="571.5" cy="359.3" r="7.6" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>mappa: 10 pt, 527 utenti, 3065 invii</title></circle>
+<circle cx="479.4" cy="356.2" r="7.4" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>oii_maree: 21 pt, 231 utenti, 2517 invii</title></circle>
+<circle cx="391.3" cy="343.3" r="7.0" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>preoii_mascherine: 68 pt, 105 utenti, 1249 invii</title></circle>
+<circle cx="301.6" cy="241.6" r="5.9" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_maxdifference: 439 pt, 47 utenti, 282 invii</title></circle>
+<circle cx="349.2" cy="333.7" r="6.5" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_maxpath: 103 pt, 72 utenti, 669 invii</title></circle>
+<circle cx="375.4" cy="322.2" r="6.8" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>divisors: 145 pt, 91 utenti, 952 invii</title></circle>
+<circle cx="149.1" cy="87.7" r="5.0" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_minimizeproduct: 1000 pt, 12 utenti, 70 invii</title></circle>
+<circle cx="500.5" cy="359.3" r="7.2" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>luiss_suppli: 10 pt, 279 utenti, 1734 invii</title></circle>
+<circle cx="514.7" cy="358.4" r="7.6" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>missioni: 13 pt, 317 utenti, 3345 invii</title></circle>
+<circle cx="315.0" cy="326.3" r="6.2" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_moodeng: 130 pt, 53 utenti, 452 invii</title></circle>
+<circle cx="428.9" cy="357.6" r="6.6" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_walrus: 16 pt, 147 utenti, 775 invii</title></circle>
+<circle cx="262.1" cy="185.6" r="5.6" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>movingfaster: 643 pt, 33 utenti, 171 invii</title></circle>
+<circle cx="505.6" cy="357.3" r="7.6" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>oii_bufale: 17 pt, 292 utenti, 3364 invii</title></circle>
+<circle cx="601.3" cy="359.3" r="8.0" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_muffin: 10 pt, 688 utenti, 5650 invii</title></circle>
+<circle cx="548.3" cy="359.3" r="6.9" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_multiplication: 10 pt, 428 utenti, 1171 invii</title></circle>
+<circle cx="528.0" cy="359.3" r="7.5" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>museo: 10 pt, 357 utenti, 2881 invii</title></circle>
+<circle cx="605.4" cy="359.3" r="7.5" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_restaurants: 10 pt, 714 utenti, 2610 invii</title></circle>
+<circle cx="586.5" cy="359.3" r="7.8" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>nanga: 10 pt, 603 utenti, 4071 invii</title></circle>
+<circle cx="437.0" cy="359.3" r="6.2" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_natoabc: 10 pt, 158 utenti, 426 invii</title></circle>
+<circle cx="435.6" cy="346.4" r="7.2" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>oii_nemesi: 57 pt, 156 utenti, 1755 invii</title></circle>
+<circle cx="346.1" cy="299.2" r="6.1" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>preoii_machete: 229 pt, 70 utenti, 357 invii</title></circle>
+<circle cx="463.3" cy="356.8" r="7.1" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_subset: 19 pt, 200 utenti, 1641 invii</title></circle>
+<circle cx="536.1" cy="359.3" r="7.7" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_figonacci: 10 pt, 384 utenti, 3887 invii</title></circle>
+<circle cx="621.4" cy="359.3" r="8.6" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_cabala: 10 pt, 824 utenti, 12870 invii</title></circle>
+<circle cx="631.3" cy="359.3" r="7.9" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>semiprimo: 10 pt, 900 utenti, 4864 invii</title></circle>
+<circle cx="576.7" cy="359.3" r="7.6" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_cake: 10 pt, 552 utenti, 3085 invii</title></circle>
+<circle cx="587.8" cy="359.3" r="8.6" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>oii_paletta: 10 pt, 610 utenti, 12849 invii</title></circle>
+<circle cx="457.6" cy="355.4" r="6.7" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_medaglie: 24 pt, 190 utenti, 869 invii</title></circle>
+<circle cx="381.3" cy="344.2" r="7.4" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_dream: 65 pt, 96 utenti, 2223 invii</title></circle>
+<circle cx="341.2" cy="355.4" r="6.0" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_asola: 24 pt, 67 utenti, 330 invii</title></circle>
+<circle cx="409.0" cy="358.4" r="6.1" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_pastryshop: 13 pt, 123 utenti, 379 invii</title></circle>
+<circle cx="466.1" cy="357.6" r="6.9" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>oii_baht: 16 pt, 205 utenti, 1207 invii</title></circle>
+<circle cx="416.9" cy="356.2" r="6.3" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_phaserepair: 21 pt, 132 utenti, 519 invii</title></circle>
+<circle cx="407.2" cy="334.0" r="7.5" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>tai_monete: 102 pt, 121 utenti, 2784 invii</title></circle>
+<circle cx="440.5" cy="355.7" r="6.9" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>mattoni: 23 pt, 163 utenti, 1175 invii</title></circle>
+<circle cx="383.6" cy="355.1" r="6.1" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_laundry: 25 pt, 98 utenti, 378 invii</title></circle>
+<circle cx="462.7" cy="358.7" r="7.4" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_pingpong: 12 pt, 199 utenti, 2304 invii</title></circle>
+<circle cx="556.8" cy="359.3" r="7.4" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_police3: 10 pt, 462 utenti, 2427 invii</title></circle>
+<circle cx="552.9" cy="359.3" r="7.7" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_police5: 10 pt, 446 utenti, 3732 invii</title></circle>
+<circle cx="414.3" cy="353.5" r="7.1" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_police6: 31 pt, 129 utenti, 1606 invii</title></circle>
+<circle cx="294.2" cy="87.7" r="6.7" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_police7: 1000 pt, 44 utenti, 859 invii</title></circle>
+<circle cx="416.9" cy="354.0" r="7.0" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_patrol2: 29 pt, 132 utenti, 1332 invii</title></circle>
+<circle cx="618.4" cy="359.3" r="8.7" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_nonna: 10 pt, 802 utenti, 15629 invii</title></circle>
+<circle cx="529.6" cy="359.3" r="7.7" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_avg: 10 pt, 362 utenti, 3532 invii</title></circle>
+<circle cx="397.5" cy="354.6" r="6.9" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_avg2: 27 pt, 111 utenti, 1185 invii</title></circle>
+<circle cx="384.8" cy="353.2" r="6.7" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_problemsetting: 32 pt, 99 utenti, 860 invii</title></circle>
+<circle cx="294.2" cy="269.3" r="6.0" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>itday_problemset: 338 pt, 44 utenti, 317 invii</title></circle>
+<circle cx="541.0" cy="359.3" r="6.9" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_pyramid: 10 pt, 401 utenti, 1124 invii</title></circle>
+<circle cx="448.4" cy="359.3" r="6.6" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_quadrilateral: 10 pt, 175 utenti, 800 invii</title></circle>
+<circle cx="486.0" cy="359.3" r="7.2" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>quasipal: 10 pt, 245 utenti, 1732 invii</title></circle>
+<circle cx="369.0" cy="349.4" r="6.3" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_rmi: 46 pt, 86 utenti, 471 invii</title></circle>
+<circle cx="370.3" cy="324.1" r="6.7" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>oii_benilluminato: 138 pt, 87 utenti, 833 invii</title></circle>
+<circle cx="387.0" cy="318.1" r="7.5" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>oii_candele: 160 pt, 101 utenti, 2743 invii</title></circle>
+<circle cx="513.0" cy="359.3" r="6.6" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_rectangles: 10 pt, 312 utenti, 744 invii</title></circle>
+<circle cx="409.9" cy="356.8" r="6.4" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>sortilegio_ribalta: 19 pt, 124 utenti, 534 invii</title></circle>
+<circle cx="622.1" cy="359.3" r="7.8" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>disuguaglianze: 10 pt, 829 utenti, 3932 invii</title></circle>
+<circle cx="472.9" cy="359.3" r="6.8" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_rollercoaster3: 10 pt, 218 utenti, 957 invii</title></circle>
+<circle cx="518.5" cy="359.3" r="7.6" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_ropes: 10 pt, 328 utenti, 3002 invii</title></circle>
+<circle cx="638.4" cy="359.3" r="8.4" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ctf: 10 pt, 959 utenti, 10463 invii</title></circle>
+<circle cx="550.6" cy="359.3" r="7.0" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>oii_salti: 10 pt, 437 utenti, 1323 invii</title></circle>
+<circle cx="601.4" cy="359.3" r="7.7" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_buckets: 10 pt, 689 utenti, 3436 invii</title></circle>
+<circle cx="483.7" cy="359.3" r="6.7" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>sbarramento: 10 pt, 240 utenti, 895 invii</title></circle>
+<circle cx="371.6" cy="331.3" r="7.3" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>tai_scavi: 112 pt, 88 utenti, 2136 invii</title></circle>
+<circle cx="369.0" cy="317.8" r="6.8" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>scontri: 161 pt, 86 utenti, 968 invii</title></circle>
+<circle cx="355.2" cy="319.2" r="6.3" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>oii_scuola: 156 pt, 76 utenti, 506 invii</title></circle>
+<circle cx="486.4" cy="358.7" r="6.9" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>noccioline: 12 pt, 246 utenti, 1111 invii</title></circle>
+<circle cx="590.9" cy="359.3" r="7.5" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>sentieri: 10 pt, 627 utenti, 2911 invii</title></circle>
+<circle cx="508.6" cy="359.3" r="7.1" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>tamburello: 10 pt, 300 utenti, 1483 invii</title></circle>
+<circle cx="319.1" cy="259.1" r="7.6" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>oii_pangramma: 375 pt, 55 utenti, 3140 invii</title></circle>
+<circle cx="350.7" cy="356.0" r="5.9" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_snowwhite: 22 pt, 73 utenti, 259 invii</title></circle>
+<circle cx="542.4" cy="359.3" r="7.6" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_cars: 10 pt, 406 utenti, 2984 invii</title></circle>
+<circle cx="638.8" cy="359.3" r="8.7" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>autogrill: 10 pt, 963 utenti, 15677 invii</title></circle>
+<circle cx="433.4" cy="353.8" r="6.9" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_money: 30 pt, 153 utenti, 1197 invii</title></circle>
+<circle cx="562.0" cy="359.3" r="7.6" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>scommessa: 10 pt, 484 utenti, 2996 invii</title></circle>
+<circle cx="359.6" cy="355.1" r="6.3" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_chess3: 25 pt, 79 utenti, 486 invii</title></circle>
+<circle cx="235.5" cy="230.9" r="5.5" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>sortilegio_strade: 478 pt, 26 utenti, 162 invii</title></circle>
+<circle cx="375.4" cy="352.9" r="6.2" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_subjects: 33 pt, 91 utenti, 434 invii</title></circle>
+<circle cx="404.4" cy="328.5" r="7.5" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>pre-egoi-parkour: 122 pt, 118 utenti, 2829 invii</title></circle>
+<circle cx="588.9" cy="359.3" r="7.8" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>sunny: 10 pt, 616 utenti, 4270 invii</title></circle>
+<circle cx="690.7" cy="359.3" r="8.7" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_scrigni: 10 pt, 1533 utenti, 14992 invii</title></circle>
+<circle cx="400.5" cy="352.4" r="6.5" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_bracketswap: 35 pt, 114 utenti, 616 invii</title></circle>
+<circle cx="397.5" cy="354.3" r="6.8" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_swappingdigits: 28 pt, 111 utenti, 1032 invii</title></circle>
+<circle cx="429.7" cy="358.2" r="6.9" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>talmart: 14 pt, 148 utenti, 1113 invii</title></circle>
+<circle cx="500.5" cy="359.3" r="6.7" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_teams: 10 pt, 279 utenti, 825 invii</title></circle>
+<circle cx="533.8" cy="359.3" r="7.4" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>gator_tesla: 10 pt, 376 utenti, 2527 invii</title></circle>
+<circle cx="381.3" cy="349.1" r="6.2" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_tower: 47 pt, 96 utenti, 400 invii</title></circle>
+<circle cx="704.1" cy="359.3" r="8.8" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>catalogo: 10 pt, 1728 utenti, 18756 invii</title></circle>
+<circle cx="332.5" cy="341.2" r="6.0" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>sortilegio_torneo: 76 pt, 62 utenti, 305 invii</title></circle>
+<circle cx="463.9" cy="352.9" r="7.2" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>oii_aeroporto: 33 pt, 201 utenti, 1745 invii</title></circle>
+<circle cx="483.2" cy="356.5" r="7.1" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>torri: 20 pt, 239 utenti, 1473 invii</title></circle>
+<circle cx="496.8" cy="357.9" r="7.5" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_trampolino: 15 pt, 270 utenti, 2761 invii</title></circle>
+<circle cx="453.4" cy="357.1" r="6.8" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>oii_alberi: 18 pt, 183 utenti, 1066 invii</title></circle>
+<circle cx="652.1" cy="359.3" r="8.3" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>preoii_treni: 10 pt, 1085 utenti, 8782 invii</title></circle>
+<circle cx="785.1" cy="359.3" r="8.9" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>massimo: 10 pt, 3568 utenti, 21022 invii</title></circle>
+<circle cx="666.1" cy="359.3" r="8.3" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_truffa: 10 pt, 1230 utenti, 8467 invii</title></circle>
+<circle cx="575.7" cy="359.3" r="7.7" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>turni: 10 pt, 547 utenti, 3532 invii</title></circle>
+<circle cx="383.6" cy="348.3" r="7.1" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>abc_verifiche: 50 pt, 98 utenti, 1530 invii</title></circle>
+<circle cx="484.6" cy="357.9" r="6.9" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>oii_artemoderna: 15 pt, 242 utenti, 1226 invii</title></circle>
+<circle cx="454.0" cy="356.0" r="6.9" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>oii_aemilia: 22 pt, 184 utenti, 1210 invii</title></circle>
+<circle cx="611.3" cy="359.3" r="7.4" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_taxi: 10 pt, 753 utenti, 2515 invii</title></circle>
+<circle cx="455.2" cy="359.3" r="6.6" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_vibingnetwork: 10 pt, 186 utenti, 790 invii</title></circle>
+<circle cx="268.7" cy="207.0" r="6.3" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_sumpartition: 565 pt, 35 utenti, 521 invii</title></circle>
+<circle cx="247.7" cy="239.9" r="4.9" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>egoi_wateringplants: 445 pt, 29 utenti, 61 invii</title></circle>
+<circle cx="392.4" cy="339.2" r="7.0" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_wine: 83 pt, 106 utenti, 1350 invii</title></circle>
+<circle cx="462.7" cy="359.0" r="7.2" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_words2: 11 pt, 199 utenti, 1824 invii</title></circle>
+<circle cx="255.1" cy="309.3" r="5.0" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>ois_notinversions: 192 pt, 31 utenti, 78 invii</title></circle>
+<circle cx="306.2" cy="323.3" r="5.8" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>iiot_wrong-modulo: 141 pt, 49 utenti, 249 invii</title></circle>
+<circle cx="448.4" cy="356.5" r="7.2" fill="#3fb950" fill-opacity="0.72" stroke="none" stroke-width="1"><title>zigzag: 20 pt, 175 utenti, 1854 invii</title></circle>
+<circle cx="323.1" cy="297.0" r="6.8" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>oii_condomini: 237 pt, 57 utenti, 1001 invii</title></circle>
+<circle cx="461.0" cy="356.2" r="7.6" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>oii_spiedini: 21 pt, 196 utenti, 3262 invii</title></circle>
+<circle cx="389.2" cy="280.8" r="7.4" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>trasporti: 296 pt, 103 utenti, 2333 invii</title></circle>
+<circle cx="383.6" cy="340.3" r="6.4" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>preoii_account: 79 pt, 98 utenti, 540 invii</title></circle>
+<circle cx="358.1" cy="334.8" r="7.4" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>preoii_sushi: 99 pt, 78 utenti, 2414 invii</title></circle>
+<circle cx="211.6" cy="290.4" r="5.8" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>sortilegio_tolet: 261 pt, 21 utenti, 228 invii</title></circle>
+<circle cx="426.6" cy="337.6" r="7.4" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>oii_bus: 89 pt, 144 utenti, 2339 invii</title></circle>
+<circle cx="417.7" cy="346.9" r="6.9" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>oii_fuga: 55 pt, 133 utenti, 1173 invii</title></circle>
+<circle cx="317.1" cy="253.4" r="7.3" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>oii_cena: 396 pt, 54 utenti, 1995 invii</title></circle>
+<circle cx="370.3" cy="333.7" r="7.3" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>oii_bastioni: 103 pt, 87 utenti, 2076 invii</title></circle>
+<circle cx="325.1" cy="270.4" r="7.3" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>oii_taglialegna: 334 pt, 58 utenti, 1999 invii</title></circle>
+<circle cx="359.6" cy="326.1" r="6.6" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>ois_excellent2: 131 pt, 79 utenti, 718 invii</title></circle>
+<circle cx="453.4" cy="354.3" r="7.8" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>footing: 28 pt, 183 utenti, 4339 invii</title></circle>
+<circle cx="372.9" cy="346.9" r="6.3" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>skyline: 55 pt, 89 utenti, 494 invii</title></circle>
+<circle cx="312.9" cy="250.9" r="6.8" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>ois_tulips: 405 pt, 52 utenti, 933 invii</title></circle>
+<circle cx="350.7" cy="283.3" r="7.3" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>oii_incendio: 287 pt, 73 utenti, 2047 invii</title></circle>
+<circle cx="294.2" cy="331.6" r="6.8" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>preoii_allenamento: 111 pt, 44 utenti, 1012 invii</title></circle>
+<circle cx="231.1" cy="87.7" r="6.6" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>preoii_statue: 1000 pt, 25 utenti, 700 invii</title></circle>
+<circle cx="283.6" cy="276.4" r="7.4" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>oii_compleanno: 312 pt, 40 utenti, 2424 invii</title></circle>
+<circle cx="294.2" cy="301.1" r="7.4" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>oii_dna: 222 pt, 44 utenti, 2367 invii</title></circle>
+<circle cx="286.3" cy="129.7" r="6.5" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>ois_jobs: 847 pt, 41 utenti, 657 invii</title></circle>
+<circle cx="303.9" cy="306.0" r="6.2" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>ois_horsey: 204 pt, 48 utenti, 398 invii</title></circle>
+<circle cx="446.5" cy="359.3" r="6.7" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>treno: 10 pt, 172 utenti, 806 invii</title></circle>
+<circle cx="358.1" cy="314.5" r="6.9" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>oii_convoglio: 173 pt, 78 utenti, 1090 invii</title></circle>
+<circle cx="268.7" cy="98.1" r="6.1" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>ois_manymax: 962 pt, 35 utenti, 353 invii</title></circle>
+<circle cx="283.6" cy="282.7" r="6.5" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>oii_concessione: 289 pt, 40 utenti, 645 invii</title></circle>
+<circle cx="194.4" cy="87.7" r="6.5" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>oii_circuiti: 1000 pt, 18 utenti, 639 invii</title></circle>
+<circle cx="166.3" cy="87.7" r="6.3" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>oii_datazione: 1000 pt, 14 utenti, 483 invii</title></circle>
+<circle cx="243.7" cy="297.5" r="5.9" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>ois_binarygrid: 235 pt, 28 utenti, 281 invii</title></circle>
+<circle cx="286.3" cy="250.9" r="5.8" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>itday_hockey: 405 pt, 41 utenti, 247 invii</title></circle>
+<circle cx="221.8" cy="87.7" r="7.0" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>preoii_piccioni: 1000 pt, 23 utenti, 1250 invii</title></circle>
+<circle cx="280.7" cy="234.7" r="6.8" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>oii_delibera: 464 pt, 39 utenti, 1074 invii</title></circle>
+<circle cx="323.1" cy="227.6" r="6.6" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>ois_magicforest: 490 pt, 57 utenti, 736 invii</title></circle>
+<circle cx="358.1" cy="285.5" r="7.4" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>oii_ristorante: 279 pt, 78 utenti, 2386 invii</title></circle>
+<circle cx="88.9" cy="87.7" r="4.7" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>ois_atc3: 1000 pt, 7 utenti, 47 invii</title></circle>
+<circle cx="402.5" cy="344.4" r="7.1" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>oii_coda: 64 pt, 116 utenti, 1589 invii</title></circle>
+<circle cx="188.0" cy="87.7" r="6.4" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>oii_disegno: 1000 pt, 17 utenti, 561 invii</title></circle>
+<circle cx="463.9" cy="358.4" r="7.5" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>ois_powerline: 13 pt, 201 utenti, 2721 invii</title></circle>
+<circle cx="336.1" cy="284.1" r="7.0" fill="#f0883e" fill-opacity="0.9" stroke="#0d1117" stroke-width="1"><title>oii_corridoi: 284 pt, 64 utenti, 1433 invii</title></circle>
+<text x="147.4" y="79.7" fill="#3fb950" font-family="monospace" font-size="10.5">ois_areaunderpath</text>
+<text x="302.2" y="100.7" fill="#3fb950" font-family="monospace" font-size="10.5">ois_police7</text>
+<text x="311.9" y="174.8" fill="#3fb950" font-family="monospace" font-size="10.5">pre_boi_sbarramento</text>
+<text x="357.2" y="217.3" fill="#3fb950" font-family="monospace" font-size="10.5">crocodile</text>
+<text x="96.9" y="99.7" fill="#f0883e" font-family="monospace" font-size="10.5">ois_atc3</text>
+<text x="276.7" y="102.1" fill="#f0883e" font-family="monospace" font-size="10.5">ois_manymax</text>
+<text x="294.3" y="133.7" fill="#f0883e" font-family="monospace" font-size="10.5">ois_jobs</text>
+<text x="331.1" y="301.0" fill="#f0883e" font-family="monospace" font-size="10.5">oii_condomini</text>
+<text x="437.0" y="406" text-anchor="middle" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Utenti che hanno risolto il problema su OliTraining (scala logaritmica)</text>
+<text x="18" y="218.0" text-anchor="middle" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" transform="rotate(-90 18 218.0)">Punti difficoltà</text>
+</svg>

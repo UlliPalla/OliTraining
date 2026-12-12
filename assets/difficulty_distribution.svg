@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 360" width="840" height="360">
+<rect x="0.5" y="0.5" width="839" height="359" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="24" y="32" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600">Distribuzione per difficoltà (punti OliTraining)</text>
+<text x="24" y="52" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">237 problemi standard (esclusi 29 task Terry senza punteggio difficoltà) · 198 al 100% vs 39 parziali</text>
+<rect x="620" y="20" width="12" height="12" rx="3" fill="#3fb950"/>
+<text x="638" y="30" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">100% (198)</text>
+<rect x="722" y="20" width="12" height="12" rx="3" fill="#f0883e"/>
+<text x="740" y="30" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Parziali (39)</text>
+<line x1="58" y1="302.0" x2="812" y2="302.0" stroke="#21262d" stroke-width="1"/>
+<text x="48" y="306.0" text-anchor="end" fill="#8b949e" font-family="monospace" font-size="11">0</text>
+<line x1="58" y1="263.7" x2="812" y2="263.7" stroke="#21262d" stroke-width="1"/>
+<text x="48" y="267.7" text-anchor="end" fill="#8b949e" font-family="monospace" font-size="11">20</text>
+<line x1="58" y1="225.3" x2="812" y2="225.3" stroke="#21262d" stroke-width="1"/>
+<text x="48" y="229.3" text-anchor="end" fill="#8b949e" font-family="monospace" font-size="11">40</text>
+<line x1="58" y1="187.0" x2="812" y2="187.0" stroke="#21262d" stroke-width="1"/>
+<text x="48" y="191.0" text-anchor="end" fill="#8b949e" font-family="monospace" font-size="11">60</text>
+<line x1="58" y1="148.7" x2="812" y2="148.7" stroke="#21262d" stroke-width="1"/>
+<text x="48" y="152.7" text-anchor="end" fill="#8b949e" font-family="monospace" font-size="11">80</text>
+<line x1="58" y1="110.3" x2="812" y2="110.3" stroke="#21262d" stroke-width="1"/>
+<text x="48" y="114.3" text-anchor="end" fill="#8b949e" font-family="monospace" font-size="11">100</text>
+<line x1="58" y1="72.0" x2="812" y2="72.0" stroke="#21262d" stroke-width="1"/>
+<text x="48" y="76.0" text-anchor="end" fill="#8b949e" font-family="monospace" font-size="11">120</text>
+<rect x="81.7" y="96.9" width="60.3" height="205.1" rx="3" fill="#3fb950"/>
+<rect x="81.7" y="93.1" width="60.3" height="3.8" rx="3" fill="#f0883e"/>
+<text x="111.9" y="86.1" text-anchor="middle" fill="#e6edf3" font-family="monospace" font-size="11" font-weight="600">107+2</text>
+<text x="111.9" y="322" text-anchor="middle" fill="#e6edf3" font-family="monospace" font-size="11">10–19</text>
+<rect x="189.4" y="250.2" width="60.3" height="51.8" rx="3" fill="#3fb950"/>
+<rect x="189.4" y="246.4" width="60.3" height="3.8" rx="3" fill="#f0883e"/>
+<text x="219.6" y="239.4" text-anchor="middle" fill="#e6edf3" font-family="monospace" font-size="11" font-weight="600">27+2</text>
+<text x="219.6" y="322" text-anchor="middle" fill="#e6edf3" font-family="monospace" font-size="11">20–49</text>
+<rect x="297.1" y="273.2" width="60.3" height="28.8" rx="3" fill="#3fb950"/>
+<rect x="297.1" y="261.8" width="60.3" height="11.5" rx="3" fill="#f0883e"/>
+<text x="327.3" y="254.8" text-anchor="middle" fill="#e6edf3" font-family="monospace" font-size="11" font-weight="600">15+6</text>
+<text x="327.3" y="322" text-anchor="middle" fill="#e6edf3" font-family="monospace" font-size="11">50–99</text>
+<rect x="404.8" y="246.4" width="60.3" height="55.6" rx="3" fill="#3fb950"/>
+<rect x="404.8" y="231.1" width="60.3" height="15.3" rx="3" fill="#f0883e"/>
+<text x="435.0" y="224.1" text-anchor="middle" fill="#e6edf3" font-family="monospace" font-size="11" font-weight="600">29+8</text>
+<text x="435.0" y="322" text-anchor="middle" fill="#e6edf3" font-family="monospace" font-size="11">100–249</text>
+<rect x="512.6" y="280.9" width="60.3" height="21.1" rx="3" fill="#3fb950"/>
+<rect x="512.6" y="256.0" width="60.3" height="24.9" rx="3" fill="#f0883e"/>
+<text x="542.7" y="249.0" text-anchor="middle" fill="#e6edf3" font-family="monospace" font-size="11" font-weight="600">11+13</text>
+<text x="542.7" y="322" text-anchor="middle" fill="#e6edf3" font-family="monospace" font-size="11">250–499</text>
+<rect x="620.3" y="290.5" width="60.3" height="11.5" rx="3" fill="#3fb950"/>
+<rect x="620.3" y="286.7" width="60.3" height="3.8" rx="3" fill="#f0883e"/>
+<text x="650.4" y="279.7" text-anchor="middle" fill="#e6edf3" font-family="monospace" font-size="11" font-weight="600">6+2</text>
+<text x="650.4" y="322" text-anchor="middle" fill="#e6edf3" font-family="monospace" font-size="11">500–999</text>
+<rect x="728.0" y="296.2" width="60.3" height="5.8" rx="3" fill="#3fb950"/>
+<rect x="728.0" y="284.8" width="60.3" height="11.5" rx="3" fill="#f0883e"/>
+<text x="758.1" y="277.8" text-anchor="middle" fill="#e6edf3" font-family="monospace" font-size="11" font-weight="600">3+6</text>
+<text x="758.1" y="322" text-anchor="middle" fill="#e6edf3" font-family="monospace" font-size="11">1000</text>
+<text x="435.0" y="346" text-anchor="middle" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Fascia punti difficoltà su training.olinfo.it (più punti = meno utenti hanno risolto il task)</text>
+</svg>
